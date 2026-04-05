@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOOLS AFF 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.sh/@google/genai@^1.4.0"
+        }
+      }
+    </script>
+    <script type="module" src="index.tsx"></script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div class="lines">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+    </div>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>TOOLS AFF 2025</h1>
+            <p>Tools All In One Image, Edit, Video Generator </p>
+            <button id="show-api-key-modal-button" class="premium-key-button">
+                PAID API KEY
+                <span id="api-key-status-indicator"></span>
+            </button>
+        </header>
+
+        <div class="card-toggle-buttons">
+            <button id="show-image-gen-button" class="toggle-button active">Buat Gambar</button>
+            <button id="show-image-edit-button" class="toggle-button">Edit Gambar</button>
+            <button id="show-video-gen-button" class="toggle-button">Buat Video</button>
+            <button id="show-product-shot-button" class="toggle-button">ProductShot Pro</button>
+            <button id="show-pose-generator-button" class="toggle-button">Pose Affiliator</button>
+            <button id="show-pose-boneka-button" class="toggle-button">Pose Boneka Aff</button>
+            <button id="show-pose-ganci-button" class="toggle-button">Pose Ganci</button>
+            <button id="show-pose-selfie-button" class="toggle-button">Pose Selfie</button>
+            <button id="show-pose-treadmill-button" class="toggle-button">Pose Treadmill</button>
+            <button id="show-batch-edit-button" class="toggle-button">Edit Keroyokan</button>
+        </div>
+
+        <main class="main-content">
+            <div id="estes-sololord-card">
+                 <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container">
+                        <div class="card-header-container">
+                            <h2>EsTes SoloLord</h2>
+                             <div class="toggle-switch-container">
+                                <label class="toggle-label" for="estes-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="estes-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="justify-content: center; margin-bottom: 1.5rem;">
+                            <button id="estes-mode-solo-button" class="toggle-button active">SoloLord</button>
+                            <button id="estes-mode-batch-button" class="toggle-button">Keroyokan</button>
+                        </div>
+
+                        <div id="estes-sololord-solo-panel">
+                            <div class="input-group">
+                                <label for="estes-sololord-prompt-input">Prompt</label>
+                                <textarea id="estes-sololord-prompt-input" rows="4" placeholder="e.g., A robot holding a red skateboard"></textarea>
+                            </div>
+
+                             <div class="input-group">
+                                <label>Aspect Ratio</label>
+                                <div class="aspect-ratio-group">
+                                    <button class="aspect-ratio-button active" data-ratio="1:1">1:1</button>
+                                    <button class="aspect-ratio-button" data-ratio="16:9">16:9</button>
+                                    <button class="aspect-ratio-button" data-ratio="9:16">9:16</button>
+                                    <button class="aspect-ratio-button" data-ratio="4:3">4:3</button>
+                                    <button class="aspect-ratio-button" data-ratio="3:4">3:4</button>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label>Model Quality</label>
+                                <div class="aspect-ratio-group">
+                                    <button class="model-quality-button" data-model="imagen-4.0-fast-generate-001">Fast</button>
+                                    <button class="model-quality-button active" data-model="imagen-4.0-generate-001">Standard</button>
+                                    <button class="model-quality-button" data-model="imagen-4.0-ultra-generate-001">Ultra</button>
+                                </div>
+                            </div>
+
+                            <div id="estes-sololord-output-container" class="file-drop-zone output-zone">
+                                <span id="estes-sololord-output-placeholder">Generated image will appear here...</span>
+                                <img id="estes-sololord-output-image" src="#" alt="Generated image output" class="image-preview-hidden"/>
+                            </div>
+
+                            <div class="button-group" style="margin-top: 1rem;">
+                               <button id="generate-estes-sololord-button">
+                                   <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                    <span>Generate Image</span>
+                                </button>
+                                <button id="preview-estes-sololord-button" class="secondary-button" disabled>
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5C21.27 7.61 17 4.5 12 4.5zm0 10c-2.48 0-4.5-2.02-4.5-4.5S9.52 5.5 12 5.5s4.5 2.02 4.5 4.5-2.02 4.5-4.5 4.5zm0-7C10.62 7.5 9.5 8.62 9.5 10s1.12 2.5 2.5 2.5 2.5-1.12 2.5-2.5S13.38 7.5 12 7.5z"/></svg>
+                                    <span>Preview</span>
+                                </button>
+                                <button id="download-estes-sololord-button" class="secondary-button" disabled>
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download</span>
+                                </button>
+                            </div>
+
+                             <div id="estes-sololord-status-container" class="status-container">
+                                 <div class="status-content">
+                                     <p id="estes-sololord-status">Ready for generation.</p>
+                                     <div id="estes-sololord-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                         <div class="progress-bar">
+                                             <div id="estes-sololord-progress-bar" class="progress-bar-fill"></div>
+                                         </div>
+                                     </div>
+                                 </div>
+                            </div>
+                        </div>
+
+                        <div id="estes-sololord-batch-panel" style="display: none;">
+                            <div id="batch-estes-sololord-settings">
+                                <div class="input-group">
+                                    <label for="batch-estes-sololord-prompt-input">Prompts (1 per line, max 10)</label>
+                                    <div class="textarea-with-counter">
+                                        <textarea id="batch-estes-sololord-prompt-input" rows="5" placeholder="A robot holding a red skateboard
+A close-up of a futuristic cityscape at night
+..."></textarea>
+                                        <span id="batch-estes-sololord-prompt-counter" class="prompt-counter">0 / 10</span>
+                                    </div>
+                                </div>
+                                 <div class="input-group">
+                                    <label>Aspect Ratio</label>
+                                    <div class="aspect-ratio-group">
+                                        <button class="batch-aspect-ratio-button active" data-ratio="1:1">1:1</button>
+                                        <button class="batch-aspect-ratio-button" data-ratio="16:9">16:9</button>
+                                        <button class="batch-aspect-ratio-button" data-ratio="9:16">9:16</button>
+                                        <button class="batch-aspect-ratio-button" data-ratio="4:3">4:3</button>
+                                        <button class="batch-aspect-ratio-button" data-ratio="3:4">3:4</button>
+                                    </div>
+                                </div>
+                                <div class="input-group">
+                                    <label>Model Quality</label>
+                                    <div class="aspect-ratio-group">
+                                        <button class="batch-model-quality-button" data-model="imagen-4.0-fast-generate-001">Fast</button>
+                                        <button class="batch-model-quality-button active" data-model="imagen-4.0-generate-001">Standard</button>
+                                        <button class="batch-model-quality-button" data-model="imagen-4.0-ultra-generate-001">Ultra</button>
+                                    </div>
+                                </div>
+                                <div class="input-group">
+                                    <label for="batch-image-delay-input">Retry & Job Delay (seconds)</label>
+                                    <input id="batch-image-delay-input" type="number" min="0" max="60" step="1" value="5">
+                                </div>
+                            </div>
+                            <div class="button-group">
+                                <button id="generate-batch-estes-sololord-button">
+                                   <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                    <span>Generate Images</span>
+                                </button>
+                                <button id="stop-batch-estes-sololord-button" style="display: none;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                                    <span>Stop</span>
+                                </button>
+                            </div>
+                            <div id="batch-estes-sololord-status-container" class="status-container">
+                                <div class="status-content">
+                                    <p id="batch-estes-sololord-status">Ready for batch generation.</p>
+                                    <div id="batch-estes-sololord-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                         <div class="progress-bar">
+                                             <div id="batch-estes-sololord-progress-bar" class="progress-bar-fill"></div>
+                                         </div>
+                                     </div>
+                                </div>
+                            </div>
+                            <div id="batch-estes-sololord-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                                <button id="download-all-estes-sololord-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download All</span>
+                                </button>
+                            </div>
+                            <div id="batch-estes-sololord-output-container" style="display: none;">
+                                <div id="batch-estes-sololord-output-grid" class="image-results-grid"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div id="nanalinglung-card">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container">
+                        <div class="card-header-container">
+                            <h2>NanaLingLung</h2>
+                             <div class="toggle-switch-container">
+                                <label class="toggle-label" for="editor-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="editor-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="source-image-grid">
+                            <div class="input-group">
+                                <label for="editor-file-input-1">Gambar Dasar (Base Image)</label>
+                                <p class="help-text">Gambar ini menentukan ukuran dan komposisi akhir.</p>
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="editor-file-input-1" role="button" aria-label="Upload the first source image">
+                                        <span id="editor-file-label-text-1">Click to upload or drag & drop</span>
+                                        <img id="editor-image-preview-1" src="#" alt="First source image preview" class="image-preview-hidden"/>
+                                        <input id="editor-file-input-1" type="file" accept="image/*" />
+                                    </label>
+                                    <button id="clear-editor-image-1" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear source image 1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                    </button>
+                                </div>
+                                <button id="select-edit-area-button" class="secondary-button" style="display: none; margin-top: 0.5rem; width: 100%;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M20.71 5.63l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-3.12 3.12-1.93-1.93c-.39-.39-1.02-.39-1.41 0l-2.34 2.34c-.39-.39-.39 1.02 0 1.41l1.93 1.93-3.12 3.12c-.39.39-.39 1.02 0 1.41l2.34 2.34c.39.39 1.02.39 1.41 0l3.12-3.12 1.93 1.93c.39.39 1.02.39 1.41 0l2.34-2.34c.39-.39.39-1.02 0-1.41l-1.93-1.93 3.12-3.12c.39-.39.39-1.02 0-1.41zM6.76 14.66L5.34 13.24l2.34-2.34 1.41 1.41-2.35 2.35zm0-5.66L5.34 7.59l2.34-2.34 1.41 1.41-2.35 2.35zm4.24 4.24l-1.41-1.41 4.48-4.48 1.41 1.41-4.48 4.48zm5.66 0l-1.41-1.41 2.35-2.35 1.41 1.41-2.35 2.35z"/></svg>
+                                    <span>Pilih Area Edit</span>
+                                </button>
+                            </div>
+                            <div class="input-group">
+                                <label for="editor-file-input-2">Gambar Tambahan / Gaya</label>
+                                <p class="help-text">Objek atau gaya dari gambar ini akan diterapkan.</p>
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="editor-file-input-2" role="button" aria-label="Upload the second source image">
+                                        <span id="editor-file-label-text-2">Click to upload or drag & drop</span>
+                                        <img id="editor-image-preview-2" src="#" alt="Second source image preview" class="image-preview-hidden"/>
+                                        <input id="editor-file-input-2" type="file" accept="image/*" />
+                                    </label>
+                                    <button id="clear-editor-image-2" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear source image 2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="input-group">
+                            <label>Edited Image</label>
+                            <div id="editor-output-container" class="file-drop-zone output-zone">
+                                 <span id="editor-output-placeholder">Output will appear here...</span>
+                                 <img id="editor-output-image" src="#" alt="Edited image output" class="image-preview-hidden"/>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="editor-prompt-input">Editing Command</label>
+                            <textarea id="editor-prompt-input" rows="2" placeholder="e.g., 'tambahkan topi bajak laut pada orang di gambar'"></textarea>
+                            <div id="quick-idea-buttons" class="button-group" style="margin-top: 0.5rem; justify-content: flex-start;">
+                                <button class="quick-idea-button">Ubah Latar</button>
+                                <button class="quick-idea-button">Tambahkan Objek</button>
+                                <button class="quick-idea-button">Ganti Warna</button>
+                                <button class="quick-idea-button">Gaya Kartun</button>
+                            </div>
+                        </div>
+                        
+                        <div class="button-group">
+                            <button id="edit-image-button">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M20.41 4.94l-1.35-1.35c-.78-.78-2.05-.78-2.83 0L3 16.82V21h4.18L19.59 7.77c.78-.78.78-2.05 0-2.83zm-14 14.12V19.5l9.5-9.5 1.56 1.56-9.5 9.5h-1.56z"/></svg>
+                                <span>Edit Image</span>
+                            </button>
+                            <button id="preview-image-button" class="secondary-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5C21.27 7.61 17 4.5 12 4.5zm0 10c-2.48 0-4.5-2.02-4.5-4.5S9.52 5.5 12 5.5s4.5 2.02 4.5 4.5-2.02 4.5-4.5 4.5zm0-7C10.62 7.5 9.5 8.62 9.5 10s1.12 2.5 2.5 2.5 2.5-1.12 2.5-2.5S13.38 7.5 12 7.5z"/></svg>
+                                <span>Preview</span>
+                            </button>
+                            <button id="download-image-button" class="secondary-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                <span>Download</span>
+                            </button>
+                            <button id="send-to-video-button" class="secondary-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                                <span>Use for Video</span>
+                            </button>
+                        </div>
+
+                        <div id="editor-status-container" class="status-container">
+                             <div class="status-content">
+                                 <p id="editor-status">Ready for editing.</p>
+                                 <div id="editor-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                     <div class="progress-bar">
+                                         <div id="editor-progress-bar" class="progress-bar-fill"></div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="fanny-darat-card">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container">
+                        <div class="card-header-container">
+                            <h2>Fanny Darat</h2>
+                            <div class="toggle-switch-container">
+                                <label class="toggle-label" for="video-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="video-auto-download" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="button-group" style="justify-content: center; margin-bottom: 1.5rem;">
+                            <button id="video-mode-solo-button" class="toggle-button active">SoloLord</button>
+                            <button id="video-mode-batch-button" class="toggle-button">Keroyokan</button>
+                        </div>
+
+                        <div id="video-gen-solo-panel">
+                            <div class="input-group" style="flex-grow: 1;">
+                                <div class="prompt-header">
+                                    <label for="prompt-input">Prompt</label>
+                                    <button id="enhance-prompt-button" class="secondary-button">
+                                        <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-2.22l-1.93-4.28c-.14-.31-.44-.52-.78-.52s-.64.21-.78-.52L11.38 9H9c-.55 0-1 .45-1 1s.45 1 1 1h2.22l1.93 4.28c.14.31.44.52.78.52s.64-.21-.78-.52L17.78 11H20c.55 0 1-.45 1-1s-.45-1-1-1zm-9.33 4h-2.2c-.39 0-.71.36-.66.75l.89 7.11c.06.45.46.79.92.79h2.3c.45 0 .86-.34.92-.79l.89-7.11c.05-.39-.27-.75-.66-.75zM4.11 13H1.89c-.39 0-.71.36-.66.75l.89 7.11c.06.45.46.79.92.79h2.3c.45 0 .86-.34.92-.79l.89-7.11c.05-.39-.27-.75-.66-.75z"/></svg>
+                                        <span>Enhance Prompt</span>
+                                    </button>
+                                </div>
+                                <textarea id="prompt-input" rows="3" placeholder="e.g., A majestic lion roaring on a cliff at sunset"></textarea>
+                            </div>
+
+                             <div class="input-group">
+                                <label>Aspect Ratio</label>
+                                <div class="aspect-ratio-group">
+                                    <button class="video-aspect-ratio-button active" data-ratio="16:9">16:9</button>
+                                    <button class="video-aspect-ratio-button" data-ratio="9:16">9:16</button>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="file-input">Conditioning Image (Optional)</label>
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="file-input" role="button" aria-label="Upload an image">
+                                        <span id="file-label-text">Click to upload or drag & drop</span>
+                                        <img id="image-preview" src="#" alt="Image preview" class="image-preview-hidden"/>
+                                        <input id="file-input" type="file" accept="image/*" />
+                                    </label>
+                                    <button id="clear-video-image" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear conditioning image">
+                                        <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button id="generate-button">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                                <span>Generate Video</span>
+                            </button>
+
+                            <div id="status-container" class="status-container">
+                                <div class="status-content">
+                                    <p id="status">Ready.</p>
+                                    <div id="video-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                        <div class="progress-bar">
+                                            <div id="video-progress-bar" class="progress-bar-fill"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="output-container" style="display: none;">
+                                 <video id="video" autoplay loop controls></video>
+                            </div>
+                        </div>
+                        <div id="video-gen-batch-panel" style="display: none;">
+                            <div class="input-group">
+                                <label for="batch-prompt-input">Prompts (1 per line, max 10)</label>
+                                <div class="textarea-with-counter">
+                                    <textarea id="batch-prompt-input" rows="5" placeholder="A cat wearing a party hat
+A dog chasing a frisbee on a sunny beach
+..."></textarea>
+                                    <span id="batch-prompt-counter" class="prompt-counter">0 / 10</span>
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label>Aspect Ratio</label>
+                                <div class="aspect-ratio-group">
+                                    <button class="batch-video-aspect-ratio-button active" data-ratio="16:9">16:9</button>
+                                    <button class="batch-video-aspect-ratio-button" data-ratio="9:16">9:16</button>
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label for="batch-video-delay-input">Retry & Job Delay (seconds)</label>
+                                <input id="batch-video-delay-input" type="number" min="0" max="60" step="1" value="10">
+                            </div>
+                            <div class="input-group">
+                                <label for="batch-file-input">Conditioning Images (Optional, max 10)</label>
+                                 <button id="batch-upload-button" class="secondary-button" style="width: 100%;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M18 20H4V6h9V4H4c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-9h-2v9zm-7.79-3.17l-1.96-2.36L5.5 18h11l-3.54-4.71zM20 4V1h-2v3h-3v2h3v3h2V6h3V4h-3z"/></svg>
+                                    <span>Select Images</span>
+                                </button>
+                                <input id="batch-file-input" type="file" accept="image/*" multiple style="display: none;" />
+                                <div id="batch-file-list" class="file-list-display">
+                                    <p>No images selected.</p>
+                                </div>
+                            </div>
+
+                            <div class="button-group">
+                                <button id="generate-batch-button">
+                                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                                    <span>Generate Videos</span>
+                                </button>
+                                <button id="stop-batch-button" style="display: none;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                                    <span>Stop</span>
+                                </button>
+                            </div>
+
+                            <div id="batch-status-container" class="status-container">
+                                <div class="status-content">
+                                    <p id="batch-status">Ready for batch generation.</p>
+                                    <div id="batch-video-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                        <div class="progress-bar">
+                                            <div id="batch-video-progress-bar" class="progress-bar-fill"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                             <div id="batch-video-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                                <button id="download-all-videos-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download All</span>
+                                </button>
+                            </div>
+                            <div id="batch-output-container" style="display: none;">
+                                <div id="batch-output-grid" class="video-results-grid"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="productshot-pro-card">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container">
+                        <div class="card-header-container">
+                             <h2>ProductShot Pro</h2>
+                             <div class="toggle-switch-container">
+                                <label class="toggle-label" for="productshot-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="productshot-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="justify-content: center; margin-bottom: 1rem;">
+                            <button id="productshot-mode-productstyle" class="toggle-button active">Product Style</button>
+                            <button id="productshot-mode-lookbook" class="toggle-button">LookBook</button>
+                            <button id="productshot-mode-mixstyle" class="toggle-button">Mix Style</button>
+                        </div>
+
+                        <div id="productshot-idle-state">
+                           <label class="productshot-uploader" for="productshot-file-input" role="button" aria-label="Upload a product image">
+                                <span>Click to begin</span>
+                           </label>
+                           <input id="productshot-file-input" type="file" accept="image/*" style="display: none;" />
+                        </div>
+
+                        <div id="productshot-uploaded-state" style="display: none;">
+                            <div class="productshot-preview-container">
+                                <img id="productshot-preview-image" src="#" alt="Your uploaded product image"/>
+                            </div>
+                            <div class="input-group" style="margin-bottom: 1rem;">
+                                <label for="productshot-custom-prompt-input">Custom Prompt (Optional)</label>
+                                <textarea id="productshot-custom-prompt-input" rows="3" placeholder="e.g., product in a snowy mountain setting, cinematic lighting"></textarea>
+                                <p class="help-text">If filled, this prompt will guide the generation. Otherwise, the selected themes/styles will be used.</p>
+                            </div>
+                            <div id="productshot-productstyle-settings">
+                                <div class="input-group" style="margin-bottom: 1rem;">
+                                    <div class="theme-selection-header">
+                                        <label>Select Ad Themes</label>
+                                        <div>
+                                            <a href="#" id="productshot-select-all" class="theme-select-link">Select All</a>
+                                            <span style="color: var(--color-text-muted); margin: 0 4px;">/</span>
+                                            <a href="#" id="productshot-deselect-all" class="theme-select-link">Deselect All</a>
+                                        </div>
+                                    </div>
+                                    <div id="productshot-themes-container" class="themes-container">
+                                        <!-- Themes will be populated by JS -->
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="button-group">
+                                <button id="productshot-generate-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                    <span>Generate</span>
+                                </button>
+                                <button id="productshot-change-photo-button" class="secondary-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M18 20H4V6h9V4H4c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-9h-2v9zm-7.79-3.17l-1.96-2.36L5.5 18h11l-3.54-4.71zM20 4V1h-2v3h-3v2h3v3h2V6h3V4h-3z"/></svg>
+                                    <span>Different Photo</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="productshot-results-state" style="display: none;">
+                           <div id="productshot-results-grid" class="productshot-results-grid">
+                                <!-- Grid items will be populated by JS -->
+                           </div>
+                           <div id="productshot-album-actions" class="button-group" style="display: none;">
+                                <button id="productshot-download-album-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download Album</span>
+                                </button>
+                                <button id="productshot-start-over-button" class="secondary-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+                                    <span>Start Over</span>
+                                </button>
+                           </div>
+                        </div>
+
+                        <div id="productshot-status-container" class="status-container">
+                            <div class="status-content">
+                                 <p id="productshot-status">Upload a product image to start.</p>
+                                 <div id="productshot-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                     <div class="progress-bar">
+                                         <div id="productshot-progress-bar" class="progress-bar-fill"></div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pose-generator-card" style="display: none;">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container" style="gap: 1.5rem;">
+                        <div class="card-header-container">
+                            <h2>Pose Affiliator Pajangan Mini Figur</h2>
+                             <div class="toggle-switch-container">
+                                <label class="toggle-label" for="pose-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="pose-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                            <span class="pose-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </span>
+                            <h3>1. Unggah Foto Potret</h3>
+                            <p class="help-text">Pastikan wajah dan tubuh terlihat jelas.</p>
+                            <div class="file-input-wrapper" style="width: 100%; max-width: 250px;">
+                                <label class="file-drop-zone" for="pose-model-file-input" id="pose-model-drop-zone" role="button">
+                                    <span id="pose-model-label-text" style="display: none; flex-direction: column; align-items: center; gap: 1rem;">
+                                        <img id="pose-model-preview" src="#" alt="Model preview" class="image-preview-hidden" style="position: relative; object-fit: cover; border-radius: 12px;"/>
+                                        <button id="pose-model-select-button" class="secondary-button" style="pointer-events: none;">Pilih Gambar</button>
+                                    </span>
+                                </label>
+                                <input id="pose-model-file-input" type="file" accept="image/*" style="display: none;"/>
+                                <button id="pose-clear-model-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear model image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                            <span class="pose-icon">
+                               <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M13 13v8h8v-8h-8zM3 21h8v-8H3v8zM3 3v8h8V3H3z"/></svg>
+                            </span>
+                            <h3>2. Unggah Foto Pajangan Mini Figur</h3>
+                            <p class="help-text">(Opsional) Tambahkan pajangan untuk dipegang.</p>
+                             <div class="file-input-wrapper" style="width: 100%; max-width: 125px;">
+                                <label class="file-drop-zone" for="pose-figure-file-input" id="pose-figure-drop-zone" role="button">
+                                     <span id="pose-figure-label-text" style="display: none; flex-direction: column; align-items: center; gap: 1rem;">
+                                        <img id="pose-figure-preview" src="#" alt="Figure preview" class="image-preview-hidden" style="position: relative; object-fit: cover; border-radius: 12px;"/>
+                                        <button id="pose-figure-select-button" class="secondary-button" style="pointer-events: none;">Pilih Gambar</button>
+                                    </span>
+                                </label>
+                                <input id="pose-figure-file-input" type="file" accept="image/*" style="display: none;"/>
+                                 <button id="pose-clear-figure-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear figure image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label>Pilih Latar Belakang</label>
+                            <div class="aspect-ratio-group">
+                                <button class="pose-background-button active" data-background="studio">Studio</button>
+                                <button class="pose-background-button" data-background="indoor">Indoor</button>
+                                <button class="pose-background-button" data-background="outdoor">Outdoor</button>
+                                <button class="pose-background-button" data-background="luxury">Luxury</button>
+                                <button class="pose-background-button" data-background="islami">Islami</button>
+                                <button class="pose-background-button" data-background="paris">Paris</button>
+                                <button class="pose-background-button" data-background="prambanan">Prambanan</button>
+                                <button class="pose-background-button" data-background="singapura">Singapura</button>
+                                <button class="pose-background-button" data-background="jewel">Jewel Changi</button>
+                                <button class="pose-background-button" data-background="grandcanyon">Grand Canyon</button>
+                                <button class="pose-background-button" data-background="cappadocia">Cappadocia</button>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="justify-content: center;">
+                            <button id="pose-generate-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                <span>Hasilkan Pose</span>
+                            </button>
+                        </div>
+
+                         <div id="pose-status-container" class="status-container">
+                            <div class="status-content">
+                                 <p id="pose-status">Unggah foto potret untuk memulai.</p>
+                                 <div id="pose-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                     <div class="progress-bar">
+                                         <div id="pose-progress-bar" class="progress-bar-fill"></div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+
+                        <div id="pose-output-container" style="display: none;">
+                           <div id="pose-output-grid" class="productshot-results-grid" style="grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));">
+                                <!-- Grid items will be populated by JS -->
+                           </div>
+                           <div id="pose-album-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                                <button id="pose-download-all-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download All</span>
+                                </button>
+                                <button id="pose-start-over-button" class="secondary-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+                                    <span>Start Over</span>
+                                </button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pose-boneka-card" style="display: none;">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container" style="gap: 1.5rem;">
+                        <div class="card-header-container">
+                            <h2>Pose Boneka Aff</h2>
+                        </div>
+
+                        <div class="pose-upload-card">
+                             <span class="pose-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </span>
+                            <h3>1. Unggah Foto Karakter</h3>
+                            <p class="help-text">Gunakan foto potret atau seluruh badan.</p>
+                            <div class="file-input-wrapper" style="width: 100%; max-width: 250px;">
+                                <label class="file-drop-zone" for="pose-boneka-character-file-input" id="pose-boneka-character-drop-zone" role="button">
+                                    <span id="pose-boneka-character-label-text" style="display: none; flex-direction: column; align-items: center; gap: 1rem;">
+                                        <img id="pose-boneka-character-preview" src="#" alt="Character preview" class="image-preview-hidden" style="position: relative; object-fit: cover; border-radius: 12px;"/>
+                                        <button id="pose-boneka-character-select-button" class="secondary-button" style="pointer-events: none;">Pilih Gambar</button>
+                                    </span>
+                                </label>
+                                <input id="pose-boneka-character-file-input" type="file" accept="image/*" style="display: none;"/>
+                                <button id="pose-boneka-clear-character-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear character image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                             <span class="pose-icon">
+                               <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M20 4h-3.17L15 2H9L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-8 11.5c-2.49 0-4.5-2.01-4.5-4.5S9.51 6.5 12 6.5s4.5 2.01 4.5 4.5-2.01 4.5-4.5 4.5z"/></svg>
+                            </span>
+                            <h3>2. Unggah Foto Boneka</h3>
+                            <p class="help-text">Pastikan boneka terlihat jelas.</p>
+                             <div class="file-input-wrapper" style="width: 100%; max-width: 250px;">
+                                <label class="file-drop-zone" for="pose-boneka-doll-file-input" id="pose-boneka-doll-drop-zone" role="button">
+                                     <span id="pose-boneka-doll-label-text" style="display: none; flex-direction: column; align-items: center; gap: 1rem;">
+                                        <img id="pose-boneka-doll-preview" src="#" alt="Doll preview" class="image-preview-hidden" style="position: relative; object-fit: cover; border-radius: 12px;"/>
+                                        <button id="pose-boneka-doll-select-button" class="secondary-button" style="pointer-events: none;">Pilih Gambar</button>
+                                    </span>
+                                </label>
+                                <input id="pose-boneka-doll-file-input" type="file" accept="image/*" style="display: none;"/>
+                                 <button id="pose-boneka-clear-doll-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear doll image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Pilih Latar Belakang</label>
+                            <div class="aspect-ratio-group">
+                                <button class="pose-boneka-background-button active" data-background="paris">Paris</button>
+                                <button class="pose-boneka-background-button" data-background="singapore">Singapura</button>
+                                <button class="pose-boneka-background-button" data-background="prambanan">Prambanan</button>
+                                <button class="pose-boneka-background-button" data-background="luxury">Luxury</button>
+                                <button class="pose-boneka-background-button" data-background="islami">Islami</button>
+                                <button class="pose-boneka-background-button" data-background="outdoor">Outdoor</button>
+                                <button class="pose-boneka-background-button" data-background="indoor">Indoor</button>
+                                <button class="pose-boneka-background-button" data-background="dual-scale">Dual Scale</button>
+                                <button class="pose-boneka-background-button" data-background="jewel">Jewel Changi</button>
+                                <button class="pose-boneka-background-button" data-background="grandcanyon">Grand Canyon</button>
+                                <button class="pose-boneka-background-button" data-background="cappadocia">Cappadocia</button>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="justify-content: center;">
+                            <button id="pose-boneka-generate-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                <span>Hasilkan 9 Pose</span>
+                            </button>
+                        </div>
+
+                         <div id="pose-boneka-status-container" class="status-container">
+                            <div class="status-content">
+                                 <p id="pose-boneka-status">Unggah foto karakter dan boneka untuk memulai.</p>
+                                 <div id="pose-boneka-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                     <div class="progress-bar">
+                                         <div id="pose-boneka-progress-bar" class="progress-bar-fill"></div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+
+                        <div id="pose-boneka-output-container" style="display: none;">
+                           <div id="pose-boneka-output-grid" class="productshot-results-grid" style="grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));">
+                           </div>
+                           <div id="pose-boneka-album-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                                <button id="pose-boneka-download-all-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download All</span>
+                                </button>
+                                <button id="pose-boneka-start-over-button" class="secondary-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+                                    <span>Start Over</span>
+                                </button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pose-ganci-card" style="display: none;">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container" style="gap: 1.5rem;">
+                        <div class="card-header-container">
+                            <h2>Pose Ganci</h2>
+                            <div class="toggle-switch-container">
+                                <label class="toggle-label" for="pose-ganci-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="pose-ganci-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                             <span class="pose-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </span>
+                            <h3>1. Unggah Foto Referensi</h3>
+                            <p class="help-text">Gunakan foto potret atau seluruh badan.</p>
+                            <div class="file-input-wrapper" style="width: 100%; max-width: 250px;">
+                                <label class="file-drop-zone" for="pose-ganci-reference-file-input" id="pose-ganci-reference-drop-zone" role="button">
+                                    <span id="pose-ganci-reference-label-text" style="display: none; flex-direction: column; align-items: center; gap: 1rem;">
+                                        <img id="pose-ganci-reference-preview" src="#" alt="Reference preview" class="image-preview-hidden" style="position: relative; object-fit: cover; border-radius: 12px;"/>
+                                        <button id="pose-ganci-reference-select-button" class="secondary-button" style="pointer-events: none;">Pilih Gambar</button>
+                                    </span>
+                                </label>
+                                <input id="pose-ganci-reference-file-input" type="file" accept="image/*" style="display: none;"/>
+                                <button id="pose-ganci-clear-reference-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear reference image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                             <span class="pose-icon">
+                               <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none" opacity=".87"/><path d="M17.4 8.22c.24.24.38.54.4.86h.6c-.02-.42-.14-.81-.35-1.16-.21-.35-.5-.64-.85-.85-.35-.21-.74-.33-1.16-.35v.6c.32.02.62.16.86.4zM12 1C5.93 1 1 5.93 1 12s4.93 11 11 11 11-4.93 11-11S18.07 1 12 1zm0 21c-5.52 0-10-4.48-10-10S6.48 2 12 2s10 4.48 10 10-4.48 10-10 10zm-1-8h2v2h-2v-2zm-1-4c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1s-1-.45-1-1v-2zm-1.78-5.6c-.24-.24-.54-.38-.86-.4v-.6c.42.02.81.14 1.16.35.35.21.64.5.85.85.21.35.33.74.35 1.16h-.6c-.02-.32-.16-.62-.4-.86zM6.59 8.22c.24-.24.54-.38.86-.4h-.01V7.22c-.43.02-.82.14-1.17.35-.35.21-.64.5-.85.85-.21.35-.33.74-.35 1.17h.6c.02-.32.16-.62.4-86z"/></svg>
+                             </span>
+                            <h3>2. Unggah Foto Ganci</h3>
+                            <p class="help-text">Pastikan gantungan kunci terlihat jelas.</p>
+                             <div class="file-input-wrapper" style="width: 100%; max-width: 250px;">
+                                <label class="file-drop-zone" for="pose-ganci-keychain-file-input" id="pose-ganci-keychain-drop-zone" role="button">
+                                     <span id="pose-ganci-keychain-label-text" style="display: none; flex-direction: column; align-items: center; gap: 1rem;">
+                                        <img id="pose-ganci-keychain-preview" src="#" alt="Keychain preview" class="image-preview-hidden" style="position: relative; object-fit: cover; border-radius: 12px;"/>
+                                        <button id="pose-ganci-keychain-select-button" class="secondary-button" style="pointer-events: none;">Pilih Gambar</button>
+                                    </span>
+                                </label>
+                                <input id="pose-ganci-keychain-file-input" type="file" accept="image/*" style="display: none;"/>
+                                 <button id="pose-ganci-clear-keychain-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear keychain image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="justify-content: center;">
+                            <button id="pose-ganci-generate-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                <span>Hasilkan 9 Pose</span>
+                            </button>
+                        </div>
+
+                         <div id="pose-ganci-status-container" class="status-container">
+                            <div class="status-content">
+                                 <p id="pose-ganci-status">Unggah foto referensi dan ganci untuk memulai.</p>
+                                 <div id="pose-ganci-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                     <div class="progress-bar">
+                                         <div id="pose-ganci-progress-bar" class="progress-bar-fill"></div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+
+                        <div id="pose-ganci-output-container" style="display: none;">
+                           <div id="pose-ganci-output-grid" class="productshot-results-grid" style="grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));">
+                           </div>
+                           <div id="pose-ganci-album-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                                <button id="pose-ganci-download-all-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download All</span>
+                                </button>
+                                <button id="pose-ganci-start-over-button" class="secondary-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+                                    <span>Start Over</span>
+                                </button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pose-selfie-card" style="display: none;">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container" style="gap: 1.5rem;">
+                        <div class="card-header-container">
+                            <h2>Pose Selfie</h2>
+                            <div class="toggle-switch-container">
+                                <label class="toggle-label" for="pose-selfie-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="pose-selfie-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                            <h3>1. Unggah Referensi Pakaian (Maks. 3)</h3>
+                            <p class="help-text">Unggah gambar atasan, bawahan, atau gaun.</p>
+                            <div class="pose-selfie-garment-grid">
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="pose-selfie-garment-input-1" role="button">
+                                        <span id="pose-selfie-garment-label-1">Pakaian 1</span>
+                                        <img id="pose-selfie-garment-preview-1" src="#" class="image-preview-hidden"/>
+                                    </label>
+                                    <input id="pose-selfie-garment-input-1" type="file" accept="image/*" style="display:none;"/>
+                                    <button id="pose-selfie-clear-garment-1" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear garment 1"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                                </div>
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="pose-selfie-garment-input-2" role="button">
+                                        <span id="pose-selfie-garment-label-2">Pakaian 2</span>
+                                        <img id="pose-selfie-garment-preview-2" src="#" class="image-preview-hidden"/>
+                                    </label>
+                                    <input id="pose-selfie-garment-input-2" type="file" accept="image/*" style="display:none;"/>
+                                    <button id="pose-selfie-clear-garment-2" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear garment 2"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                                </div>
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="pose-selfie-garment-input-3" role="button">
+                                        <span id="pose-selfie-garment-label-3">Pakaian 3</span>
+                                        <img id="pose-selfie-garment-preview-3" src="#" class="image-preview-hidden"/>
+                                    </label>
+                                    <input id="pose-selfie-garment-input-3" type="file" accept="image/*" style="display:none;"/>
+                                    <button id="pose-selfie-clear-garment-3" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear garment 3"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                             <span class="pose-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </span>
+                            <h3>2. Unggah Foto Referensi Model</h3>
+                            <p class="help-text">Gunakan foto potret atau seluruh badan.</p>
+                            <div class="file-input-wrapper" style="width: 100%; max-width: 250px;">
+                                <label class="file-drop-zone" for="pose-selfie-model-input" role="button">
+                                    <span id="pose-selfie-model-label">Pilih Gambar Model</span>
+                                    <img id="pose-selfie-model-preview" src="#" class="image-preview-hidden"/>
+                                </label>
+                                <input id="pose-selfie-model-input" type="file" accept="image/*" style="display: none;"/>
+                                <button id="pose-selfie-clear-model-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear reference image"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="justify-content: center;">
+                            <button id="pose-selfie-generate-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                <span>Hasilkan 6 Pose</span>
+                            </button>
+                        </div>
+
+                         <div id="pose-selfie-status-container" class="status-container">
+                            <div class="status-content">
+                                 <p id="pose-selfie-status">Unggah referensi pakaian dan model untuk memulai.</p>
+                                 <div id="pose-selfie-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                     <div class="progress-bar">
+                                         <div id="pose-selfie-progress-bar" class="progress-bar-fill"></div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+
+                        <div id="pose-selfie-output-container" style="display: none;">
+                           <div id="pose-selfie-output-grid" class="productshot-results-grid" style="grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));">
+                           </div>
+                           <div id="pose-selfie-album-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                                <button id="pose-selfie-download-all-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download All</span>
+                                </button>
+                                <button id="pose-selfie-start-over-button" class="secondary-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+                                    <span>Start Over</span>
+                                </button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pose-treadmill-card" style="display: none;">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container" style="gap: 1.5rem;">
+                        <div class="card-header-container">
+                            <h2>Pose Treadmill</h2>
+                            <div class="toggle-switch-container">
+                                <label class="toggle-label" for="pose-treadmill-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="pose-treadmill-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                            <h3>1. Unggah Referensi Pakaian (Maks. 3)</h3>
+                            <p class="help-text">Unggah gambar atasan, bawahan, atau gaun.</p>
+                            <div class="pose-selfie-garment-grid">
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="pose-treadmill-garment-input-1" role="button">
+                                        <span id="pose-treadmill-garment-label-1">Pakaian 1</span>
+                                        <img id="pose-treadmill-garment-preview-1" src="#" class="image-preview-hidden"/>
+                                    </label>
+                                    <input id="pose-treadmill-garment-input-1" type="file" accept="image/*" style="display:none;"/>
+                                    <button id="pose-treadmill-clear-garment-1" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear garment 1"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                                </div>
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="pose-treadmill-garment-input-2" role="button">
+                                        <span id="pose-treadmill-garment-label-2">Pakaian 2</span>
+                                        <img id="pose-treadmill-garment-preview-2" src="#" class="image-preview-hidden"/>
+                                    </label>
+                                    <input id="pose-treadmill-garment-input-2" type="file" accept="image/*" style="display:none;"/>
+                                    <button id="pose-treadmill-clear-garment-2" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear garment 2"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                                </div>
+                                <div class="file-input-wrapper">
+                                    <label class="file-drop-zone" for="pose-treadmill-garment-input-3" role="button">
+                                        <span id="pose-treadmill-garment-label-3">Pakaian 3</span>
+                                        <img id="pose-treadmill-garment-preview-3" src="#" class="image-preview-hidden"/>
+                                    </label>
+                                    <input id="pose-treadmill-garment-input-3" type="file" accept="image/*" style="display:none;"/>
+                                    <button id="pose-treadmill-clear-garment-3" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear garment 3"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pose-upload-card">
+                             <span class="pose-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 0 24 24" width="32px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </span>
+                            <h3>2. Unggah Foto Referensi Model</h3>
+                            <p class="help-text">Gunakan foto potret atau seluruh badan.</p>
+                            <div class="file-input-wrapper" style="width: 100%; max-width: 250px;">
+                                <label class="file-drop-zone" for="pose-treadmill-model-input" role="button">
+                                    <span id="pose-treadmill-model-label">Pilih Gambar Model</span>
+                                    <img id="pose-treadmill-model-preview" src="#" class="image-preview-hidden"/>
+                                </label>
+                                <input id="pose-treadmill-model-input" type="file" accept="image/*" style="display: none;"/>
+                                <button id="pose-treadmill-clear-model-button" class="icon-button clear-upload-button" style="display: none;" aria-label="Clear reference image"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg></button>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="justify-content: center;">
+                            <button id="pose-treadmill-generate-button" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                                <span>Hasilkan 4 Pose</span>
+                            </button>
+                        </div>
+
+                         <div id="pose-treadmill-status-container" class="status-container">
+                            <div class="status-content">
+                                 <p id="pose-treadmill-status">Unggah referensi pakaian dan model untuk memulai.</p>
+                                 <div id="pose-treadmill-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                     <div class="progress-bar">
+                                         <div id="pose-treadmill-progress-bar" class="progress-bar-fill"></div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+
+                        <div id="pose-treadmill-output-container" style="display: none;">
+                           <div id="pose-treadmill-output-grid" class="image-results-grid" style="grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));">
+                           </div>
+                           <div id="pose-treadmill-album-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                                <button id="pose-treadmill-download-all-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                    <span>Download All</span>
+                                </button>
+                                <button id="pose-treadmill-start-over-button" class="secondary-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+                                    <span>Start Over</span>
+                                </button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="batch-editor-card" style="display: none;">
+                <div class="card-container" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-perspective="1500" data-tilt-glare data-tilt-max-glare="0.1" data-tilt-scale="1.02" data-tilt-reset="true">
+                    <div class="content-container">
+                         <div class="card-header-container">
+                           <h2>Edit Keroyokan</h2>
+                            <div class="toggle-switch-container">
+                                <label class="toggle-label" for="batch-editor-auto-download">Auto Download</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="batch-editor-auto-download">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="batch-editor-file-input">Source Images (max 20)</label>
+                            <button id="batch-editor-upload-button" class="secondary-button" style="width: 100%;">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M18 20H4V6h9V4H4c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-9h-2v9zm-7.79-3.17l-1.96-2.36L5.5 18h11l-3.54-4.71zM20 4V1h-2v3h-3v2h3v3h2V6h3V4h-3z"/></svg>
+                                <span>Select Images</span>
+                            </button>
+                            <input id="batch-editor-file-input" type="file" accept="image/*" multiple style="display: none;">
+                            <div id="batch-editor-file-list" class="file-list-display">
+                                <p>No images selected.</p>
+                            </div>
+                        </div>
+            
+                        <div class="input-group">
+                            <label for="batch-editor-prompt-input">Editing Prompts (1 per line, max 20)</label>
+                            <div class="textarea-with-counter">
+                                <textarea id="batch-editor-prompt-input" rows="4" placeholder="Make the image black and white...
+Add a vintage film grain effect...
+Change the background to a futuristic city..."></textarea>
+                                <span id="batch-editor-prompt-counter" class="prompt-counter">0 / 20</span>
+                            </div>
+                        </div>
+
+                        <div class="button-group">
+                            <button id="generate-batch-edit-button">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"></path><path d="M20.41 4.94l-1.35-1.35c-.78-.78-2.05-.78-2.83 0L3 16.82V21h4.18L19.59 7.77c.78-.78.78-2.05 0-2.83zm-14 14.12V19.5l9.5-9.5 1.56 1.56-9.5 9.5h-1.56z"></path></svg>
+                                <span>Generate Edits</span>
+                            </button>
+                            <button id="stop-batch-edit-button" style="display: none;">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"></path><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"></path></svg>
+                                <span>Stop</span>
+                            </button>
+                        </div>
+            
+                        <div class="status-container">
+                            <div class="status-content">
+                                <p id="batch-editor-status">Ready for batch editing.</p>
+                                <div id="batch-editor-progress-wrapper" class="progress-wrapper" style="display: none;">
+                                    <div class="progress-bar">
+                                        <div id="batch-editor-progress-bar" class="progress-bar-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div id="batch-editor-actions" class="button-group" style="display: none; margin-top: 1rem;">
+                            <button id="download-all-batch-edit-button">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 0 24 24" width="20px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                                <span>Download All</span>
+                            </button>
+                        </div>
+            
+                        <div id="batch-editor-output-container" style="display: none;">
+                            <div id="batch-editor-output-grid"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Mask Editor Modal -->
+    <div id="mask-editor-modal" class="modal-overlay" style="display: none;">
+        <div class="mask-modal-content">
+            <h3>Pilih Area untuk Diedit</h3>
+            <p class="modal-subtitle">Gambar di area yang ingin Anda ubah. Area yang ditandai akan terpengaruh oleh perintah Anda.</p>
+            <div id="mask-canvas-container">
+                <canvas id="mask-canvas"></canvas>
+            </div>
+            <div class="mask-controls">
+                <div class="brush-slider-group">
+                    <label for="brush-size-slider">Ukuran Kuas</label>
+                    <input type="range" id="brush-size-slider" min="5" max="100" value="30">
+                </div>
+                <div class="button-group">
+                    <button id="mask-undo-button" class="secondary-button">Undo</button>
+                    <button id="mask-clear-button" class="secondary-button">Clear</button>
+                    <button id="mask-save-button">Simpan Mask</button>
+                </div>
+            </div>
+            <button id="mask-editor-close-button" class="icon-button modal-close-btn" aria-label="Close mask editor">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+            </button>
+        </div>
+    </div>
+
+
+    <!-- Image Preview Modal -->
+    <div id="image-preview-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content-preview">
+            <img id="modal-preview-image" src="#" alt="Edited image preview" />
+            <button id="modal-preview-close-button" class="icon-button modal-close-btn" aria-label="Close image preview">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- API Key Modal -->
+    <div id="api-key-modal" class="modal-overlay" style="display: none;">
+        <div class="api-key-modal-content">
+            <h3>Isi API Key Premium</h3>
+            <p class="modal-subtitle">Your key is saved locally in your browser and never sent to our servers.</p>
+            <div class="input-group">
+                <label for="premium-api-key-input">Premium API Key</label>
+                <input id="premium-api-key-input" type="password" placeholder="Enter your key here">
+            </div>
+            <div class="button-group">
+                <button id="save-api-key-button">
+                    <span>Save Key</span>
+                </button>
+                <button id="clear-api-key-button" class="secondary-button">
+                    <span>Clear Key</span>
+                </button>
+            </div>
+            <p id="api-key-modal-status"></p>
+            <button id="api-key-modal-close-button" class="icon-button modal-close-btn" aria-label="Close API Key modal">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="currentColor"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script>
+        VanillaTilt.init(document.querySelectorAll("[data-tilt]"), {});
+    </script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
